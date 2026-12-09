@@ -58,7 +58,7 @@ def main() -> int:
 
     font = load_font(16)
     title_font = load_font(20)
-    header = "pytest 输出（七个场景全部通过）"
+    header = "pytest -v output (all 7 scenarios passed)"
     height = MARGIN * 2 + LINE_HEIGHT * (len(lines) + 2)
     image = Image.new("RGB", (MARGIN * 2 + WIDTH_CHARS * 10, height), (18, 20, 24))
     draw = ImageDraw.Draw(image)
