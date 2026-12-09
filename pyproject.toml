@@ -1,0 +1,11 @@
+[project]
+name = "clawhunt-2412-commission-version-switch-tests"
+version = "1.0.0"
+description = "Commission rule version switching integration tests (minimal testable engine, PostgreSQL 16, frozen clock)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"
+filterwarnings = ["ignore::DeprecationWarning"]

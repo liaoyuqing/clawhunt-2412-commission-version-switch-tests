@@ -1,0 +1,20 @@
+chg-1 生效区间改闭区间 => RED
+    =========================== short test summary info ===========================
+    FAILED tests/integration/test_signed_on_effective_day.py::test_signed_on_effective_day
+    1 failed, 6 passed in 10.07s
+chg-2 成交人不收尾差 => RED
+    FAILED tests/integration/test_rule_version_switch.py::test_effective_day_before_batch_run
+    FAILED tests/integration/test_signed_on_effective_day.py::test_signed_on_effective_day
+    5 failed, 2 passed in 11.41s
+chg-3 审批不查重 => RED
+    =========================== short test summary info ===========================
+    FAILED tests/integration/test_duplicate_effective_date.py::test_duplicate_effective_date_rejected
+    1 failed, 6 passed in 12.25s
+chg-4 选版改用回款日 => RED
+    FAILED tests/integration/test_signed_before_switch.py::test_payment_after_switch_uses_signed_version
+    FAILED tests/integration/test_signed_on_effective_day.py::test_signed_on_effective_day
+    3 failed, 4 passed in 10.34s
+chg-5 选版只读发布缓存 => RED
+    FAILED tests/integration/test_signed_before_switch.py::test_payment_after_switch_uses_signed_version
+    FAILED tests/integration/test_signed_on_effective_day.py::test_signed_on_effective_day
+    7 failed in 8.65s

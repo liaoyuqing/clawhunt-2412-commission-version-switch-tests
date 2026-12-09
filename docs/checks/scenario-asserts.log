@@ -1,0 +1,10 @@
+场景文件 | 用例 | 断言数 | 版本断言 | 金额断言
+tests/integration/test_rule_version_switch.py | 1 | 14 | 8 | 5
+tests/integration/test_signed_before_switch.py | 1 | 6 | 4 | 4
+tests/integration/test_signed_on_effective_day.py | 1 | 10 | 7 | 5
+tests/integration/test_duplicate_effective_date.py | 1 | 10 | 5 | 3
+tests/integration/test_rejected_version.py | 1 | 13 | 6 | 3
+tests/integration/test_club_scoped_table.py | 1 | 17 | 7 | 6
+tests/integration/test_reversal_replay.py | 1 | 14 | 5 | 6
+用例总数: 7
+PASS

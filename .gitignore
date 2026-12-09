@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+.cache/
+.pytest_cache/
+*.pyc
+docs/clean-run/

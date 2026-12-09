@@ -1,0 +1,5 @@
+AC=1 | 状态项=pytest 全量 | 期望值=七条用例全部 PASSED、退出码 0 | 实测值=7 passed in 10.68s、退出码 0 | 证据=docs/pytest-output.txt 与 docs/pytest-output.png
+AC=2 | 状态项=每个场景的版本号断言 | 期望值=七个场景各至少一条版本断言 | 实测值=版本断言命中数 8/4/7/5/6/7/5（按场景文件顺序） | 证据=docs/checks/scenario-asserts.log
+AC=2 | 状态项=每个场景的每人金额断言 | 期望值=七个场景各至少一条三人金额断言 | 实测值=金额断言命中数 5/4/5/3/3/6/6（按场景文件顺序） | 证据=docs/checks/scenario-asserts.log
+AC=2 | 状态项=金额与独立实现一致 | 期望值=三人金额等于 Fraction 独立算出的值 | 实测值=七场景逐人相等，尾差归成交人后三人之和等于应发总额 | 证据=tests/oracle/expected_amounts.py 与 docs/pytest-output.txt
+AC=3 | 状态项=README 场景表 | 期望值=七行，含输入、期望版本、期望金额 | 实测值=七行齐全，版本记号与三人金额逐格比对 PASS | 证据=docs/checks/readme-table.log
